@@ -520,6 +520,8 @@
   EmulatorPkg/Application/RedfishPlatformConfig/RedfishPlatformConfig.inf
 !endif
 !include RedfishPkg/Redfish.dsc.inc
+  # TuyenHV1 add to build TuyenDriver
+  EmulatorPkg/TuyenDriver/TuyenDriver.inf
 
 [BuildOptions]
   #
