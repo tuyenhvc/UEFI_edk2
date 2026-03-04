@@ -522,6 +522,8 @@
 !include RedfishPkg/Redfish.dsc.inc
   # TuyenHV1 add to build TuyenDriver
   EmulatorPkg/TuyenDriver/TuyenDriver.inf
+  # TuyenHV1 add to build TuyenApp
+  EmulatorPkg/TuyenApp/TuyenApp.inf
 
 [BuildOptions]
   #

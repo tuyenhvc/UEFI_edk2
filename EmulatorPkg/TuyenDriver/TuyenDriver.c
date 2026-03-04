@@ -21,7 +21,7 @@ EFI_GUID gTuyenProtocolGuid = {
 // --- HÀM THỰC THI (IMPLEMENTATION) ---
 // Đây là hàm thực sự nằm trong Driver sẽ được App gọi.
 void TuyenHello(void) {
-  Print(L"TuyenDriver phan hoi: Hello tuyen tai nang!\n");
+  Print(L"TuyenDriver: Hello tuyen tai nang!\n");
 }
 
 // Khởi tạo Struct Protocol với con trỏ trỏ tới hàm TuyenHello
